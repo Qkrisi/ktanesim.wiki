@@ -87,8 +87,10 @@ async def hold_cmd(self, author):
 
 To solve the module, use `self.handle_solve(author)`; to strike, use `self.handle_strike(author)`
 
-Our full class now looks like this:
+So a typical file looks like this:
 ```py
+import modules
+
 class ModuleName(modules.Module):
     identifiers = ["modulename"]
     display_name = "Module Name"
