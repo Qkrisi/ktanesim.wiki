@@ -87,6 +87,8 @@ async def hold_cmd(self, author):
 
 To solve the module, use `self.handle_solve(author)`; to strike, use `self.handle_strike(author)`
 
+You can use Python's [random](https://docs.python.org/3/library/random.html) library for randomization.
+
 So a typical file looks like this:
 ```py
 import modules
