@@ -2,6 +2,8 @@
 
 To create a new module, create a new file `name.py` in the `modules` directory where `name` is the name of the module (use underscores instead of spaces)
 
+To find more about and their methods, take a look at the [API Reference](https://github.com/Qkrisi/ktanesim/wiki/API-Reference)
+
 Inside the file, import the `modules` module:
 ```py
 import modules
