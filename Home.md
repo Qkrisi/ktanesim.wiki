@@ -72,7 +72,7 @@ async def press_cmd(self, author, parts):
 
 | Parameter name | Value |
 | - | - |
-| author | The user who invoked the command. Will be passed to methods like `handle_solve`, `usage`, etc. |
+| author | The user who invoked the command. Will be passed to methods like [`handle_solve`](https://github.com/Qkrisi/ktanesim/wiki/Modules#handle_solveauthor), [`usage`](https://github.com/Qkrisi/ktanesim/wiki/Modules#usageauthor), etc. |
 | parts | List of arguments of the command. For example, if the keyword (in `COMMANDS`) is "press", and "press 5" is ran, `parts` will be `["5"]`
 
 If there are no arguments to the command, you can add the `modules.noparts` decorator to the method, and make it only have an `author` parameter
