@@ -85,7 +85,7 @@ async def hold_cmd(self, author):
     #Instructions when held
 ```
 
-To solve the module, use `self.handle_solve(author)`; to strike, use `self.handle_strike(author)`
+To solve the module, use [`self.handle_solve(author)`](https://github.com/Qkrisi/ktanesim/wiki/Modules#handle_solveauthor); to strike, use [`self.handle_strike(author)`](https://github.com/Qkrisi/ktanesim/wiki/Modules#handle_strikeauthor).
 
 You can use Python's [random](https://docs.python.org/3/library/random.html) library for randomization.
 
