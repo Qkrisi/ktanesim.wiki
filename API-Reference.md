@@ -1,6 +1,6 @@
 # API Reference
 
-Classes used when creating a module:
+Modules used when creating a module:
 
 
 -[bomb](https://github.com/Qkrisi/ktanesim/wiki/Bomb)
