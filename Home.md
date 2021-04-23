@@ -12,7 +12,7 @@ import modules
 Create a class with the name of the module deriving from `modules.Module`:
 
 ```py
-class Name(modules.Module):pass
+class ModuleName(modules.Module):pass
 ```
 
 If the module needs some kind of initialization (eg. setting variables, states, etc.), create an object constructor with `bomb` and `ident` parameters and call the `modules.Module` constructor with said parameters first:
