@@ -3,6 +3,8 @@
 Classes used when creating a module:
 
 
--[Bomb](https://github.com/Qkrisi/ktanesim/wiki/Bomb)
+-[bomb](https://github.com/Qkrisi/ktanesim/wiki/Bomb)
 
--[Module](https://github.com/Qkrisi/ktanesim/wiki/Module)
+-[modules](https://github.com/Qkrisi/ktanesim/wiki/Module)
+
+-[edgework](https://github.com/Qkrisi/ktanesim/wiki/Edgework)
