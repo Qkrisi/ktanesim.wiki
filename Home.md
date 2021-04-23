@@ -99,11 +99,11 @@ class ModuleName(modules.Module):
     manual_name = "Module Name"
     help_text = "Use `{cmd} press n` to press the button n times; use `{cmd} hold` to hold the button."
     module_score = 1
-    
+
     def __init__(self, bomb, ident):
         super().__init__(bomb, ident)
         #Your code here
-    
+
     @modules.check_solve_cmd
     async def press_cmd(self, author, parts):
         if not parts or not parts[0].isdigit():
@@ -111,13 +111,13 @@ class ModuleName(modules.Module):
         for i in range(int(parts[0])):
             self.log("Button pressed")
             #Instructions when pressed
-    
+
     @modules.check_solve_cmd
     @modules.noparts
     async def hold_cmd(self, author):
         self.log("Button held")
         #Instructions when held
-    
+
     COMMANDS = {
         "press": press_cmd
         "hold": hold_cmd
