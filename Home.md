@@ -23,7 +23,7 @@ def __init__(self, bomb, ident):
     #Your code here
 ```
 
-`bomb` is an istance of [`bomb.Bomb`](https://github.com/Qkrisi/ktanesim/wiki/Bomb) and `ident` is the ID of the module
+`bomb` is an istance of [`bomb.Bomb`](https://github.com/Qkrisi/ktanesim/wiki/Bomb#bombbomb) and `ident` is the ID of the module
 
 Add the following fields to the class (not as instance fields):
 | Name | Value |
