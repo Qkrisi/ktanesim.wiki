@@ -41,4 +41,4 @@ Represents a port plate.
 
 | Attribute | Value |
 | - | - |
-| ports | list of [Port Types](https://github.com/Qkrisi/ktanesim/wiki/Edgework#edgeworkporttype) representing the present ports on the plate|
+| ports | List of [Port Types](https://github.com/Qkrisi/ktanesim/wiki/Edgework#edgeworkporttype) representing the present ports on the plate|
