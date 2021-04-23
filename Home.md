@@ -119,3 +119,5 @@ class ModuleName(modules.Module):
         "hold": hold_cmd
     }
 ```
+
+And that's it, you're done :D
