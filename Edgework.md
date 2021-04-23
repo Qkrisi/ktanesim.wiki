@@ -1,5 +1,11 @@
 # Edgework
 
+## `edgework.BatteryType`
+
+An enumeration holding the types of batteries used for filtering.
+
+Enum values: `Any`, `D`, `AA`
+
 ## `edgework.BatteryWidget`
 
 Represents a battery holder.
@@ -20,4 +26,19 @@ Represents an indicator.
 
 | Attribute | Value |
 | - | - |
-| code | 
+| code | [Indicator](https://github.com/Qkrisi/ktanesim/wiki/Edgework#edgeworkindicator) instance representing the code of this indicator |
+| lit | `True` if the indicator is lit, `False` if unlit |
+
+## `edgework.PortType`
+
+An enumeration holding all the port types.
+
+Enum values: `Serial`, `Parallel`, `DVI`, `PS2`, `RJ45`, `StereoRCA`
+
+## `edgework.PortPlateWidget`
+
+Represents a port plate.
+
+| Attribute | Value |
+| - | - |
+| ports | list of [Port Types](https://github.com/Qkrisi/ktanesim/wiki/Edgework#edgeworkporttype) |
