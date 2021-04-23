@@ -40,6 +40,8 @@ Represents a module.
 | ident | The ID of the module |
 | solved | Boolean value indicating whether the module is solved or not |
 
+The following methods are instance methods of `modules.Module`
+
 ## `usage(author)`
 
 (Coroutine) Sends the module's usage info to Discord (Await it when an unknown command is given)
