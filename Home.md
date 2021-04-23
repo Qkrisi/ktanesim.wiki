@@ -40,7 +40,7 @@ Optional fields:
 | - | - |
 | vanilla | `True`/`False` - If True, the module will be displayed as a vanilla, otherwise as a modded module (defaults to `False` if not added)
 
-Next, create a `get_svg` method. This method will be called when the player runs the `view` command on the module. The returned value should be an SVG string that will be rendered and sent to the Discord channel
+Next, create a `get_svg` method. (Unless, you're working on a module with animations, in which case see the [Animated render](https://github.com/Qkrisi/ktanesim/wiki/Animated-render) page.) This method will be called when the player runs the `view` command on the module. The returned value should be an SVG string that will be rendered and sent to the Discord channel
 
 This method is an instance method (with a `self` parameter), other than that, it should also have a `led` parameter, which is the color of the status light of the module (indicates whether the module is solved or not). There should be a circle on the SVG filled with said color. (Usually in the top-right corner)
 
