@@ -86,3 +86,34 @@ async def hold_cmd(self, author):
 ```
 
 To solve the module, use `self.handle_solve(author)`; to strike, use `self.handle_strike(author)`
+
+Our full class now looks like this:
+```py
+identifiers = ["modulename"]
+display_name = "Module Name"
+manual_name = "Module Name"
+help_text = "Use `{cmd} press n` to press the button n times; use `{cmd} hold` to hold the button."
+module_score = 1
+
+def __init__(self, bomb, ident):
+    super().__init__(bomb, ident)
+    #Your code here
+
+@modules.check_solve_cmd
+async def press_cmd(self, author, parts):
+    if not parts or not parts[0].isdigit():
+        return await self.usage(author) #Send invalid command message
+    for i in range(int(parts[0])):
+        self.log("Button pressed")
+        #Instructions when pressed
+
+@modules.check_solve_cmd
+@modules.noparts
+async def hold_cmd(self, author):
+    self.log("Button held")
+    #Instructions when held
+
+COMMANDS = {
+    "press": press_cmd
+    "hold": hold_cmd
+}
