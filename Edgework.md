@@ -2,7 +2,7 @@
 
 ## `edgework.BatteryType`
 
-An enumeration holding the types of batteries used for filtering.
+An enumeration holding the types of batteries used for [filtering](https://github.com/Qkrisi/ktanesim/wiki/Bomb#get_battery_countfilter--edgeworkbatterytypeany).
 
 Enum values: `Any`, `D`, `AA`
 
