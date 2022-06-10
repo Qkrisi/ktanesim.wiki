@@ -104,6 +104,13 @@ class ModuleName(modules.Module):
         super().__init__(bomb, ident)
         #Your code here
 
+    def get_svg(self, led):
+        return (f'<svg viewBox="0 0 348 348" fill="#fff" stroke-linecap="butt" stroke-linejoin="round" stroke-miterlimit="10" xmlns:xlink="http://www.w3.org/1999/xlink">'
+                f'<path stroke="#000" stroke-width="2" d="M5 5h338v338h-338z"/>'
+                f'<path stroke="#000" d="M38 96h100v100h-100zM144 96h100v100h-100zM38 202h100v100h-100zM144 202h100v100h-100z"/>'
+                f'<circle fill="{led}" stroke="#000" cx="298" cy="40.5" r="15" stroke-width="2"/>'
+                f'</svg>')
+
     @modules.check_solve_cmd
     async def press_cmd(self, author, parts):
         if not parts or not parts[0].isdigit():
